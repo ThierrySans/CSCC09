@@ -1,0 +1,13 @@
+# OS Files
+Thumbs.db
+.DS_Store
+
+# node.js
+node_modules
+uploads
+db
+
+*.nogit
+
+# Personal MCP credentials
+.agents/mcp_config.json

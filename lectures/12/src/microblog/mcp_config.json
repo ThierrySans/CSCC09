@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "microblog": {
+      "serverUrl": "http://127.0.0.1:3001/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MICROBLOG_TOKEN"
+      }
+    }
+  }
+}

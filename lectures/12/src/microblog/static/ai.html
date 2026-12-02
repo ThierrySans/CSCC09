@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Microblog</title>
+    <link href="style/main.css" rel="stylesheet" />
+    <link href="style/form.css" rel="stylesheet" />
+    <script type="module" src="js/ai.mjs"></script>
+  </head>
+  <body>
+    <header><a href="/" id="title">Microblog</a></header>
+    <h1>AI access</h1>
+    <p>
+      Create a personal access token for your AI client. It can read, post and
+      vote as you, and delete your own messages. Keep it private.
+    </p>
+    <p id="error_box" role="alert"></p>
+    <form id="token_form" class="complex_form">
+      <label
+        >Token name
+        <input name="name" class="form_element" value="AI client" maxlength="80" required
+      /></label>
+      <label
+        >Expires in days
+        <input name="days" class="form_element" type="number" min="1" max="90" value="30" required
+      /></label>
+      <button class="btn" type="submit">Create token</button>
+    </form>
+    <section id="new_token" hidden>
+      <h2>Copy your token now</h2>
+      <p>
+        It will only be shown once.
+      </p>
+      <textarea
+        id="token_value"
+        class="complex_form form_element"
+        rows="3"
+        cols="60"
+        readonly
+        aria-label="New personal access token"
+      ></textarea>
+    </section>
+    <h2>Your tokens</h2>
+    <ul id="tokens" class="complex_form"></ul>
+  </body>
+</html>
